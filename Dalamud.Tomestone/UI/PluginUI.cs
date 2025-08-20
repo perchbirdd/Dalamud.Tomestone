@@ -1,5 +1,5 @@
 using Dalamud.Interface.Windowing;
-using ImGuiNET;
+using Dalamud.Bindings.ImGui;
 using System.Numerics;
 using Dalamud.Interface.Utility.Raii;
 using System;
@@ -92,7 +92,7 @@ namespace Dalamud.Tomestone.UI
                         {
                             ImGuiEx.LineCentered("###TomestoneLogo", () =>
                             {
-                                ImGui.Image(logo.ImGuiHandle, new(125f, 125f));
+                                ImGui.Image(logo.Handle, new Vector2(125f, 125f));
                                 if (ImGui.IsItemHovered())
                                     ImGui.SetTooltip(imageHint);
                             });
